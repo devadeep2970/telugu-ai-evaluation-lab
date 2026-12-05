@@ -29,7 +29,7 @@ AI models often produce Telugu that is grammatically correct but unnatural, too 
 | [04-error-taxonomy.md](04-error-taxonomy.md) | Types of errors AI makes in Telugu, with examples from my evaluations | Done |
 | [05-style-guide.md](05-style-guide.md) | Register, vocabulary and loanword rules I use when judging | Done |
 | [06-localization](06-localization/localization-examples.md) | Adapting units, names, festivals and idioms for Telugu readers | Done |
-| 07-reflection.md | My findings in plain English | Done |
+| [07-reflection.md](07-reflection.md) | My findings in plain English | Done |
 
 ## My Evaluation Method
 
