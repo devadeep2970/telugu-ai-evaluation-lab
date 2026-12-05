@@ -7,7 +7,7 @@ A portfolio project showing how I evaluate AI-generated Telugu: finding errors, 
 
 ## About Me
 - **Native language: Telugu
-- **Region / dialect: Andhra Pradesh
+- **Region / dialect: Andhra Pradesh/ Vijayawada/ NTR District-520012
 - **Education: Completed my Bachelor's of Engineering in Computer Science and Engineering
 - **Telugu education: Studied Telugu till 10 th class
 - **Experience with Telugu: Private Tutor for students till class 10th including telugu
@@ -39,7 +39,7 @@ Each AI output is scored from 1 to 5 on four criteria:
 - **Cultural fit:** Are references, dates, units, and idioms appropriate for Telugu readers?
 
 ## Tools Used
-GitHub, Markdown, Google Sheets, [list the AI tools you test, e.g., ChatGPT, Gemini, Google Translate]
+GitHub, Markdown, Google Sheets, ChatGPT, Gemini, Google Translate
 
 ## Notes
 - All source texts in this repository were written by me.
