@@ -23,13 +23,13 @@ AI models often produce Telugu that is grammatically correct but unnatural, too 
 ## What's Inside
 | Folder / File | Description | Status |
 |---|---|---|
-| `01-rubric/` | My 1-5 scoring system for translation quality | Coming soon |
-| `02-evaluations/` | 10 AI outputs rated and analyzed | Coming soon |
-| `03-rewrites/` | My improved Telugu versions | Coming soon |
-| `04-error-taxonomy.md` | Types of errors AI makes in Telugu | Coming soon |
-| `05-style-guide.md` | Register, dialect, and loanword guidelines | Coming soon |
-| `06-localization/` | Adapting dates, units, names, idioms | Coming soon |
-| `07-reflection.md` | My findings in plain English | Coming soon |
+| `01-rubric/` | My 1-5 scoring system for translation quality | Done |
+| `02-evaluations/` | 10 AI outputs rated and analyzed | Done |
+| `03-rewrites/` | My improved Telugu versions | Done |
+| `04-error-taxonomy.md` | Types of errors AI makes in Telugu | Done |
+| `05-style-guide.md` | Register, dialect, and loanword guidelines | Done |
+| `06-localization/` | Adapting dates, units, names, idioms | Done |
+| `07-reflection.md` | My findings in plain English | Done |
 
 ## My Evaluation Method
 Each AI output is scored from 1 to 5 on four criteria:
